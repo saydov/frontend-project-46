@@ -1,0 +1,39 @@
+{
+  "name": "@hexlet/code",
+  "version": "0.1.0",
+  "description": "Compares two configuration files and shows a difference.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "gendiff": "bin/gendiff.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "keywords": [
+    "diff",
+    "cli",
+    "json",
+    "yaml"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^15.1.0",
+    "js-yaml": "^5.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@jest/globals": "^30.5.2",
+    "eslint": "^9.39.5",
+    "eslint-config-airbnb-extended": "^3.3.0",
+    "jest": "^30.5.2"
+  }
+}
